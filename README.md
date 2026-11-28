@@ -118,3 +118,7 @@ FEM models, Python 3 with numpy and matplotlib for the figures.
 
 Confirm the V5 verdict with a second auxiliary grid or M = 49, check that the chosen layout's narrowest gap
 and 600 nm height can be fabricated in TiO₂, and plan calibration of the 4 × 4 matrix on a real device.
+
+## Related
+
+- [dhpsf-metasurface](https://github.com/Sorrawit9/dhpsf-metasurface): dual-channel DH-PSF metasurface wavefront sensor at 532 nm (SiNₓ, FDTDX)
